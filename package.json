@@ -95,7 +95,7 @@
     "@shgysk8zer0/polyfills": "^0.8.4",
     "eslint": "^10.5.0",
     "http-server": "^14.1.1",
-    "rollup": "^4.53.2"
+    "rollup": "^5.1.0"
   },
   "allowScripts": {
     "fsevents@2.3.3": true
